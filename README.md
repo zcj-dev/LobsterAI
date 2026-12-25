@@ -10,9 +10,9 @@ Describe a task in plain language. LobsterAI reads your files, runs tools, drive
 edits Office documents live, and hands back finished work — across **macOS, Windows, iOS, Android, HarmonyOS**, and IM.
 
 <p>
-  <a href="https://github.com/netease-youdao/LobsterAI/releases/latest"><img src="https://img.shields.io/github/v/release/netease-youdao/LobsterAI?style=flat-square&label=release&color=FF5A36" alt="Latest release" /></a>
-  <a href="https://github.com/netease-youdao/LobsterAI/stargazers"><img src="https://img.shields.io/github/stars/netease-youdao/LobsterAI?style=flat-square&color=FFB000" alt="GitHub stars" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/netease-youdao/LobsterAI?style=flat-square" alt="MIT license" /></a>
+  <a href="https://github.com/zcj-dev/LobsterAI/releases/latest"><img src="https://img.shields.io/github/v/release/zcj-dev/LobsterAI?style=flat-square&label=release&color=FF5A36" alt="Latest release" /></a>
+  <a href="https://github.com/zcj-dev/LobsterAI/stargazers"><img src="https://img.shields.io/github/stars/zcj-dev/LobsterAI?style=flat-square&color=FFB000" alt="GitHub stars" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/zcj-dev/LobsterAI?style=flat-square" alt="MIT license" /></a>
   <img src="https://img.shields.io/badge/desktop-macOS%20%7C%20Windows-4493F8?style=flat-square" alt="Desktop platforms: macOS and Windows" />
   <img src="https://img.shields.io/badge/mobile-iOS%20%7C%20Android%20%7C%20HarmonyOS-10B981?style=flat-square" alt="Mobile platforms: iOS, Android and HarmonyOS" />
   <a href="https://x.com/LobsterAIYoudao"><img src="https://img.shields.io/badge/follow-%40LobsterAIYoudao-000000?style=flat-square&logo=x" alt="Follow LobsterAI on X" /></a>
@@ -92,8 +92,8 @@ What you can do from your phone:
 
 | Platform | Tech stack | Minimum OS | Source | Get started |
 | --- | --- | --- | --- | --- |
-| **macOS** | Electron · React · Bundled DSH | macOS 13+ (Apple Silicon / Intel) | [`src/`](src) | [Apple Silicon](https://github.com/netease-youdao/LobsterAI/releases/latest/download/LobsterAI--mac-arm64.dmg) · [Intel](https://github.com/netease-youdao/LobsterAI/releases/latest/download/LobsterAI--mac-x64.dmg) |
-| **Windows** | Electron · React · Bundled DSH | Windows 10/11 (x64) | [`src/`](src) | [Windows x64 (.exe)](https://github.com/netease-youdao/LobsterAI/releases/latest/download/LobsterAI--win-x64.exe) |
+| **macOS** | Electron · React · Bundled DSH | macOS 13+ (Apple Silicon / Intel) | [`src/`](src) | [Apple Silicon](https://github.com/zcj-dev/LobsterAI/releases/latest/download/LobsterAI--mac-arm64.dmg) · [Intel](https://github.com/zcj-dev/LobsterAI/releases/latest/download/LobsterAI--mac-x64.dmg) |
+| **Windows** | Electron · React · Bundled DSH | Windows 10/11 (x64) | [`src/`](src) | [Windows x64 (.exe)](https://github.com/zcj-dev/LobsterAI/releases/latest/download/LobsterAI--win-x64.exe) |
 | **iOS** | Swift · SwiftUI · SQLite | iOS 15.0+ (iPhone · iPad · Duo) | [`apps/ios/`](apps/ios) | [App download](https://c.youdao.com/dict/hardware/lobsterai/m-download.html) · [Build guide](apps/ios/README.md) |
 | **Android** | Kotlin · Jetpack Compose · Material 3 | Android 7.0+ (API 24) | [`apps/android/`](apps/android) | [App download](https://c.youdao.com/dict/hardware/lobsterai/m-download.html) · [Build guide](apps/android/README.md) |
 | **HarmonyOS** | ArkTS · ArkUI · C++ | HarmonyOS 6.0+ (API 20, phone and tablet) | [`apps/harmony/`](apps/harmony) | [Build and test guide](apps/harmony/README.md) |
@@ -162,9 +162,9 @@ What you can do from your phone:
 ## Quick start
 
 1. **Install LobsterAI Desktop.** Download from the [official website](https://lobsterai.youdao.com/#/download-list), or grab the latest GitHub release directly:
-   [macOS (Apple Silicon)](https://github.com/netease-youdao/LobsterAI/releases/latest/download/LobsterAI--mac-arm64.dmg) ·
-   [macOS (Intel)](https://github.com/netease-youdao/LobsterAI/releases/latest/download/LobsterAI--mac-x64.dmg) ·
-   [Windows x64](https://github.com/netease-youdao/LobsterAI/releases/latest/download/LobsterAI--win-x64.exe)
+   [macOS (Apple Silicon)](https://github.com/zcj-dev/LobsterAI/releases/latest/download/LobsterAI--mac-arm64.dmg) ·
+   [macOS (Intel)](https://github.com/zcj-dev/LobsterAI/releases/latest/download/LobsterAI--mac-x64.dmg) ·
+   [Windows x64](https://github.com/zcj-dev/LobsterAI/releases/latest/download/LobsterAI--win-x64.exe)
 2. **Choose a model.** Sign in to use the built-in models, or add your own API key / local provider under **Settings → Custom Model**.
 3. **Give it a task.** Pick a working folder, choose a permission preset, describe what you want, and approve actions inline as it works. Generated files open live in the side panel.
 4. **Connect your phone & automate.** Click **Connect your phone** in the bottom-left sidebar to enable remote control and scan the QR code for the [iOS / Android app](https://c.youdao.com/dict/hardware/lobsterai/m-download.html) — or go further with **Kits · Skills · Connectors**, **Settings → Plugins**, **Scheduled Tasks**, and **Settings → IM Bot**.
@@ -232,7 +232,7 @@ LobsterAI/
 **Prerequisites:** Node.js `>=24.22.3 <25`, npm `>=11.17.0 <12`, Git, and `tar`. (`.npmrc` sets `engine-strict=true`, so other Node.js or npm versions fail at install; upgrade older npm with `npm install -g npm@11.17.0`.)
 
 ```bash
-git clone https://github.com/netease-youdao/LobsterAI.git
+git clone https://github.com/zcj-dev/LobsterAI.git
 cd LobsterAI
 npm install
 
@@ -322,20 +322,20 @@ Join the WeChat group for help, feedback, and release news, or follow [@LobsterA
 
 <img src="docs/res/wechat-group.png" alt="WeChat community QR code" width="180" />
 
-Report bugs and request features through [GitHub Issues](https://github.com/netease-youdao/LobsterAI/issues/new/choose).
+Report bugs and request features through [GitHub Issues](https://github.com/zcj-dev/LobsterAI/issues/new/choose).
 
 ## Contributing
 
-Contributions across Desktop, iOS, Android, HarmonyOS, Skills, and DSH bundles are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), [`apps/ios/README.md`](apps/ios/README.md), or [`apps/android/README.md`](apps/android/README.md), and browse [good first issues](https://github.com/netease-youdao/LobsterAI/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22).
+Contributions across Desktop, iOS, Android, HarmonyOS, Skills, and DSH bundles are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), [`apps/ios/README.md`](apps/ios/README.md), or [`apps/android/README.md`](apps/android/README.md), and browse [good first issues](https://github.com/zcj-dev/LobsterAI/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22).
 
 ## Star history
 
 If LobsterAI helps you get real work done — at your desk or from your phone — consider starring the repository to follow our desktop and mobile releases.
 
-<a href="https://www.star-history.com/#netease-youdao/lobsterai&Date">
+<a href="https://www.star-history.com/#zcj-dev/lobsterai&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=netease-youdao/lobsterai&type=Date&theme=dark" />
-    <img src="https://api.star-history.com/svg?repos=netease-youdao/lobsterai&type=Date" alt="Star history chart" width="600" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=zcj-dev/lobsterai&type=Date&theme=dark" />
+    <img src="https://api.star-history.com/svg?repos=zcj-dev/lobsterai&type=Date" alt="Star history chart" width="600" />
   </picture>
 </a>
 
